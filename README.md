@@ -313,22 +313,6 @@ An educational assistant exploring retrieval-based question answering from relev
 
 ---
 
-## 07 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhagya0007&show_icons=true&hide_border=true&bg_color=111820&title_color=C5D0DA&icon_color=91A9BC&text_color=B8C4CF&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=bhagya0007&hide_border=true&background=111820&ring=91A9BC&fire=C5D0DA&currStreakLabel=C5D0DA&sideLabels=B8C4CF&dates=8998A6"/>
-
-<br/><br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=bhagya0007&bg_color=111820&color=B8C4CF&line=7890A5&point=E7EDF2&area=true&hide_border=true&custom_title=Contribution%20History"/>
-
-</div>
-
----
-
 ## 08 / CONNECT
 
 <div align="center">
