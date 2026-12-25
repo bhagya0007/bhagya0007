@@ -1,10 +1,10 @@
 <!-- ===================================================== -->
-<!-- BHAGYA VARSHNEY | MINIMAL CARBON · ROUNDED SVG CARDS  -->
+<!-- BHAGYA VARSHNEY | MINIMAL CARBON · SHORT & ROUNDED    -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Bhagya Varshney — AI / ML Engineer & Full-Stack Developer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=155&color=0:0D1117,50:161B22,100:21262D&text=Bhagya%20Varshney&fontSize=46&fontColor=E6EDF3&fontAlignY=42&desc=AI%20/%20ML%20Engineer%20%20%C2%B7%20%20Full-Stack%20Developer&descSize=14&descAlignY=68&animation=fadeIn" alt="Bhagya Varshney"/>
 
 <br/>
 
@@ -15,23 +15,30 @@
 <a href="https://www.codechef.com/users/bhagya0007"><img src="https://img.shields.io/badge/CODECHEF-161B22?style=flat&logo=codechef&logoColor=C9D1D9" alt="CodeChef"/></a>
 <a href="https://www.credly.com/users/bhagya-varshney"><img src="https://img.shields.io/badge/CREDLY-161B22?style=flat&logo=credly&logoColor=C9D1D9" alt="Credly"/></a>
 <a href="mailto:bhagyavarshney07@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=flat&logo=gmail&logoColor=C9D1D9" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=bhagya0007&style=flat&color=30363D&labelColor=0D1117&label=VIEWS" alt="Profile views"/>
 
-<br/><br/>
+<br/>
 
-<img width="100%" src="./assets/stats.svg" alt="Key highlights: 150+ GCP Badges, AIR 19 Claude India Quiz 2026, 2x 2nd Hackathon Podiums, 2-Star CodeChef"/>
+<img src="https://img.shields.io/badge/150%2B-GCP%20BADGES-161B22?style=flat&labelColor=3D444D" alt="150+ GCP Badges"/>
+<img src="https://img.shields.io/badge/AIR%2019-CLAUDE%20QUIZ-161B22?style=flat&labelColor=3D444D" alt="AIR 19"/>
+<img src="https://img.shields.io/badge/2x%202ND-HACKATHONS-161B22?style=flat&labelColor=3D444D" alt="2x 2nd Hackathons"/>
+<img src="https://img.shields.io/badge/2%E2%98%85-CODECHEF-161B22?style=flat&labelColor=3D444D" alt="2 Star CodeChef"/>
+<img src="https://komarev.com/ghpvc/?username=bhagya0007&style=flat&color=3D444D&labelColor=0D1117&label=VIEWS" alt="Profile views"/>
 
 </div>
 
+<br/>
+
 ## 01 / ABOUT
 
-B.Tech CSE (AI & ML) undergraduate at **ABES Engineering College** and former **Machine Learning Intern at FlyRank**. I build explainable AI, GenAI, and full-stack software across healthcare, climate tech, and personal finance — seeking **Data Science & ML** opportunities.
+B.Tech CSE (AI & ML) undergraduate at **ABES Engineering College** and former **Machine Learning Intern at FlyRank**. I build explainable AI, GenAI, and full-stack software across healthcare, climate tech, and finance — seeking **Data Science & ML** opportunities.
 
 ```python
-degree   = "B.Tech CSE (AI & ML) · ABES EC (2024–2028) · CGPA 8.0/10"
-focus    = ["Explainable ML", "GenAI & RAG", "Full-Stack", "Google Cloud"]
-location = "Uttar Pradesh, India"
+degree     = "B.Tech CSE (AI & ML) · ABES EC (2024–2028) · CGPA 8.0/10"
+focus      = ["Explainable ML", "GenAI & RAG", "Full-Stack", "Google Cloud"]
+location   = "Uttar Pradesh, India"
 ```
+
+---
 
 ## 02 / STACK
 
@@ -75,45 +82,60 @@ location = "Uttar Pradesh, India"
 <img src="https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=C9D1D9" alt="Git"/>
 <kbd>Power BI</kbd> <kbd>Excel</kbd> <kbd>VS Code</kbd>
 
+---
+
 ## 03 / PROJECTS
 
-<div align="center">
+- **ScreenWise AI** — Explainable preventive healthcare (`0.7722 AUROC`, `26K` synthetic profiles, consent-aware genomics, multilingual care tracking) · [Live ↗](https://screenwise-ai-nine.vercel.app/)  
+  <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>FastAPI</kbd> <kbd>Scikit-learn</kbd> <kbd>SHAP</kbd>
 
-<a href="https://screenwise-ai-nine.vercel.app/"><img width="49%" src="./assets/proj-screenwise.svg" alt="ScreenWise AI — Live Demo"/></a>
-&nbsp;
-<a href="https://vayuwise-ai-one.vercel.app/"><img width="49%" src="./assets/proj-vayuwise.svg" alt="VayuWise AI — Live Demo"/></a>
+- **VayuWise AI** — Gemini air quality assistant (`96.65/100` PromptWars, `155` tests, `95.41%` coverage, 48-hr forecasts & carbon insights) · [Live ↗](https://vayuwise-ai-one.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/vayuwise-ai)  
+  <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Gemini AI</kbd> <kbd>Open-Meteo</kbd> <kbd>Recharts</kbd>
 
-<br/><br/>
+- **Expenso** — AI personal finance tracker (`95%+` AI statement parser accuracy, auto-categorization, budgets & real-time analytics) · [Live ↗](https://expenso-expense-tracker-website.vercel.app/)  
+  <kbd>React 19</kbd> <kbd>TypeScript</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>Supabase</kbd>
 
-<a href="https://expenso-expense-tracker-website.vercel.app/"><img width="49%" src="./assets/proj-expenso.svg" alt="Expenso — Live Demo"/></a>
-&nbsp;
-<a href="https://github.com/bhagya0007/Rag-based-teaching-assistant"><img width="49%" src="./assets/proj-rag.svg" alt="RAG Teaching Assistant — Source"/></a>
+- **RAG Teaching Assistant** — 5-stage RAG pipeline (video → audio → transcripts → vector embeddings) for context-aware LLM Q&A · [Repo ↗](https://github.com/bhagya0007/Rag-based-teaching-assistant)  
+  <kbd>Python</kbd> <kbd>RAG</kbd> <kbd>LLMs</kbd>
 
-<sub><a href="https://github.com/bhagya0007/vayuwise-ai">VayuWise AI Source ↗</a> · <a href="https://github.com/2006-Arehan/CivicFix">CivicFix ↗</a> · <a href="https://study-grup-finder.vercel.app/">Study Group Finder ↗</a> · <a href="https://typing-masters.vercel.app/">Typing Master ↗</a> · <a href="https://www.bhagyavarshney.in/">3D Portfolio ↗</a></sub>
+<details>
+<summary>More projects</summary>
 
-</div>
+- **CivicFix** — AI civic complaint classification, CV detection & routing · [Repo ↗](https://github.com/2006-Arehan/CivicFix)
+- **Study Group Finder** — Student matching platform · [Live ↗](https://study-grup-finder.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/study_grup_finder)
+- **Typing Master** — Retro terminal typing game · [Live ↗](https://typing-masters.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/Typing_master)
+- **3D Portfolio** — Interactive Three.js & GSAP site · [Live ↗](https://www.bhagyavarshney.in/)
+
+</details>
+
+---
 
 ## 04 / EXPERIENCE
 
-<a href="https://github.com/bhagya0007/flyrank-internship-ml"><img width="100%" src="./assets/experience.svg" alt="Machine Learning Intern — FlyRank (Jul – Sep 2026, Remote)"/></a>
+**Machine Learning Intern — FlyRank** · `Jul – Sep 2026 · Remote` · [Notebooks ↗](https://github.com/bhagya0007/flyrank-internship-ml)
+- Engineered and evaluated ML models using **Python, Scikit-learn, Pandas, and NumPy** across preprocessing and feature engineering workflows.
+- Collaborated with the AI team to develop, test, deploy, and document real-world ML solutions.
+
+---
 
 ## 05 / RECOGNITION & CERTIFICATIONS
 
-<img width="100%" src="./assets/achievements.svg" alt="Recognition and Achievements"/>
+**Achievements**
+- **`2nd`** Cognitive Chaos Hackathon 2026 — Microsoft Office Noida (*2,000+ participants*)
+- **`2nd`** Retina AI Hackathon — Kaggle (*Deep Learning & NLP dropout prediction*)
+- **`AIR 19`** Claude India Quiz 2026 (*170+ colleges · National Top 100*)
+- **`2★`** CodeChef · **Honor** HP-PowerLabs 2.0 Hackathon
 
-<br/><br/>
+**Certifications**
+- Google Cloud Skills Boost — **150+ Badges** ([Profile ↗](https://www.skills.google/public_profiles/7b4babdb-b77d-4c7b-99ca-d5b50169c15f)) · Oracle **Agentic AI** & **Cloud Infrastructure** Foundations
+- EY & Microsoft **AI Skills Passport** ([Verify ↗](https://gsp.ey.com/shared-certificate/f7078aaf96f149109ca378b8d5ee80a6)) · Anthropic **AI Fluency** ([Verify ↗](https://verify.skilljar.com/c/do8j8ogfx3ix)) · McKinsey.org **Forward** ([Badge ↗](https://www.credly.com/badges/1746e494-5ed3-4baf-b78f-59c29a1cf7ac/linked_in_profile))
+- ISRO IIRS **Geocomputation** · CodeWithHarry **Data Science (2026)** · Google **AI** & **Prompting Essentials** · [All previews ↗](https://www.bhagyavarshney.in/#certifications)
 
-<img width="100%" src="./assets/certs.svg" alt="Certifications"/>
+---
 
 <div align="center">
-<sub>Verify: <a href="https://www.skills.google/public_profiles/7b4babdb-b77d-4c7b-99ca-d5b50169c15f">Google Cloud ↗</a> · <a href="https://gsp.ey.com/shared-certificate/f7078aaf96f149109ca378b8d5ee80a6">EY & Microsoft ↗</a> · <a href="https://verify.skilljar.com/c/do8j8ogfx3ix">Anthropic ↗</a> · <a href="https://www.credly.com/badges/1746e494-5ed3-4baf-b78f-59c29a1cf7ac/linked_in_profile">McKinsey.org ↗</a> · <a href="https://www.bhagyavarshney.in/#certifications">All Previews ↗</a></sub>
-</div>
 
-## 06 / CONNECT
-
-<div align="center">
-
-Open to **Data Science**, **Machine Learning**, and **AI Engineering** opportunities.
+**Let's connect** — open to Data Science, ML & AI Engineering opportunities.
 
 <br/>
 
