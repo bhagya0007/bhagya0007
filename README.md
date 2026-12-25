@@ -5,11 +5,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=205&color=0:0B0C10,50:16222E,100:263848&text=Bhagya%20Varshney&fontSize=50&fontColor=EEF2F6&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%20%E2%80%A2%20%20Full-Stack%20Developer%20%20%E2%80%A2%20%20150%2B%20GCP%20Badges&descSize=14&descAlignY=63&animation=fadeIn" alt="Bhagya Varshney"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0B0C10,50:142333,100:263B50&text=Bhagya%20Varshney&fontSize=52&fontColor=EEF2F6&fontAlignY=38&desc=AI%20/%20ML%20Engineer%20%20%C2%B7%20%20Full-Stack%20Developer%20%20%C2%B7%20%20150%2B%20GCP%20Badges&descSize=14&descAlignY=63&animation=fadeIn" alt="Bhagya Varshney"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=400&size=15&duration=3400&pause=1100&color=8EB4D6&center=true&vCenter=true&width=720&lines=B.Tech+CSE+(AI+%26+ML)+%40+ABES+Engineering+College;Former+Machine+Learning+Intern+%40+FlyRank;Building+Explainable+AI+%26+GenAI+Applications;AIR+19+%C2%B7+Claude+India+Quiz+2026+%7C+2x+Hackathon+Runner-Up" alt="Role highlights"/>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=15&duration=3200&pause=1000&color=8EB4D6&center=true&vCenter=true&width=720&lines=%3E+B.Tech+CSE+(AI%2FML)+%40+ABES+Engineering+College;%3E+Former+Machine+Learning+Intern+%40+FlyRank;%3E+Explainable+AI+%C2%B7+GenAI+%C2%B7+Full-Stack+Systems;%3E+AIR+19+Claude+India+Quiz+2026+%C2%B7+2x+Hackathon+Runner-Up" alt="Terminal role highlights"/>
 
 <br/>
 
@@ -21,6 +21,13 @@
 <a href="https://www.credly.com/users/bhagya-varshney"><img src="https://img.shields.io/badge/CREDLY-16202B?style=flat-square&logo=credly&logoColor=B8CCE0" alt="Credly"/></a>
 <a href="mailto:bhagyavarshney07@gmail.com"><img src="https://img.shields.io/badge/EMAIL-16202B?style=flat-square&logo=gmail&logoColor=B8CCE0" alt="Email"/></a>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/150%2B-GCP%20SKILL%20BADGES-101924?style=for-the-badge&labelColor=263B50" alt="150+ GCP Skill Badges"/>
+<img src="https://img.shields.io/badge/AIR%2019-CLAUDE%20INDIA%20QUIZ-101924?style=for-the-badge&labelColor=263B50" alt="AIR 19 Claude India Quiz"/>
+<img src="https://img.shields.io/badge/2x%202ND-HACKATHON%20PODIUMS-101924?style=for-the-badge&labelColor=263B50" alt="2x 2nd Hackathon Podiums"/>
+<img src="https://img.shields.io/badge/2%E2%98%85-CODECHEF%20RATING-101924?style=for-the-badge&labelColor=263B50" alt="2 Star CodeChef Rating"/>
+
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=bhagya0007&style=flat-square&color=253647&labelColor=0B0C10&label=VIEWS" alt="Profile views"/>
@@ -29,48 +36,13 @@
 
 </div>
 
-<br/>
-
-<table width="100%">
-<tr>
-<td align="center" width="25%">
-
-### `150+`
-**Google Cloud Badges**  
-<sub>BigQuery · Vertex AI · GKE</sub>
-
-</td>
-<td align="center" width="25%">
-
-### `AIR 19`
-**Claude India Quiz 2026**  
-<sub>170+ colleges nationwide</sub>
-
-</td>
-<td align="center" width="25%">
-
-### `2× 2nd`
-**Hackathon Positions**  
-<sub>Cognitive Chaos · Retina AI</sub>
-
-</td>
-<td align="center" width="25%">
-
-### `2★`
-**CodeChef Rating**  
-<sub>Competitive programming</sub>
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## 01 / OVERVIEW
 
 <table width="100%">
 <tr>
-<td width="62%" valign="top">
+<td width="54%" valign="top">
 
 ### Hello, I'm Bhagya.
 
@@ -79,30 +51,31 @@ Computer Science undergraduate specializing in **Artificial Intelligence & Machi
 I build explainable AI, GenAI, and full-stack software across **healthcare, climate tech, and personal finance** — taking ideas from data preprocessing and model evaluation to FastAPI backends, React/Next.js interfaces, and cloud deployment.
 
 **Currently focused on:**
-- **Machine Learning & Data Science** — interpretable models, evaluation, and analytics
-- **Generative & Agentic AI** — RAG pipelines, Gemini-powered workflows, and LLM apps
-- **Full-Stack Engineering** — React, Next.js, TypeScript, and FastAPI systems
-- **Cloud & MLOps** — Google Cloud, Vertex AI, BigQuery, Cloud Run, and Terraform
+- **Machine Learning & Data Science** — interpretable models, evaluation & analytics
+- **Generative & Agentic AI** — RAG pipelines, Gemini workflows & LLM apps
+- **Full-Stack Engineering** — React, Next.js, TypeScript & FastAPI systems
+- **Cloud & MLOps** — Google Cloud, Vertex AI, BigQuery, Cloud Run & Terraform
 
 </td>
-<td width="38%" valign="top">
+<td width="46%" valign="top">
 
-### AT A GLANCE
+### `profile.yml`
 
-**B.Tech — CSE (AI & ML)**  
-ABES Engineering College, Ghaziabad  
-`2024 – 2028` · **CGPA: `8.0 / 10`**
-
-**CBSE Class XII**  
-G.K. Silver Stone Sr. Sec. School  
-`2024` · **`83%`**
-
----
-
-**Location:** Uttar Pradesh, India  
-**Experience:** ML Intern @ FlyRank  
-**Credentials:** 10+ certs · 150+ GCP badges  
-**Languages:** English · Hindi
+```yaml
+name:       Bhagya Varshney
+degree:     B.Tech CSE (AI & ML), 2024–2028
+college:    ABES Engineering College
+cgpa:       8.0 / 10
+class_xii:  CBSE · 83% (2024)
+experience: ML Intern @ FlyRank
+location:   Uttar Pradesh, India
+languages:  [English, Hindi]
+focus:
+  - Explainable ML & Data Science
+  - Generative & Agentic AI
+  - Full-Stack Web & Cloud (GCP)
+status:     "Open to AI/ML & Data Science roles"
+```
 
 </td>
 </tr>
@@ -179,6 +152,17 @@ G.K. Silver Stone Sr. Sec. School
 </tr>
 </table>
 
+<div align="center">
+
+```mermaid
+flowchart LR
+    A["01 · Data & Feature Eng."] --> B["02 · ML, SHAP & GenAI"]
+    B --> C["03 · React, Next.js & FastAPI"]
+    C --> D["04 · GCP, Tests & Deployment"]
+```
+
+</div>
+
 ---
 
 ## 03 / FEATURED PROJECTS
@@ -190,10 +174,13 @@ G.K. Silver Stone Sr. Sec. School
 ### 01 — ScreenWise AI
 **Explainable AI Preventive Healthcare**
 
+<img src="https://img.shields.io/badge/AUROC-0.7722-16222E?style=flat-square&labelColor=0B0C10" alt="AUROC 0.7722"/>
+<img src="https://img.shields.io/badge/PROFILES-26K%20SYNTHETIC-16222E?style=flat-square&labelColor=0B0C10" alt="26K Synthetic Profiles"/>
+
 Preventive screening and risk prioritization platform built with fairness-aware analytics and explainable predictions.
 
-- Achieved **`0.7722 AUROC`** on synthetic evaluation
-- Consent-aware genomic insights, multilingual patient engagement, and closed-loop care tracking across **`26,000` synthetic profiles**
+- Consent-aware genomic insights and multilingual patient engagement
+- Closed-loop care tracking and population-level health analytics
 
 <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>FastAPI</kbd> <kbd>Python</kbd> <kbd>Scikit-learn</kbd> <kbd>SHAP</kbd>
 
@@ -207,10 +194,14 @@ Preventive screening and risk prioritization platform built with fairness-aware 
 ### 02 — VayuWise AI
 **GenAI Urban Air Quality Assistant**
 
+<img src="https://img.shields.io/badge/PROMPTWARS-96.65%2F100-16222E?style=flat-square&labelColor=0B0C10" alt="PromptWars 96.65/100"/>
+<img src="https://img.shields.io/badge/TESTS-155%20PASSING-16222E?style=flat-square&labelColor=0B0C10" alt="155 Passing Tests"/>
+<img src="https://img.shields.io/badge/COVERAGE-95.41%25-16222E?style=flat-square&labelColor=0B0C10" alt="95.41% Coverage"/>
+
 Gemini-powered air quality assistant delivering **48-hour pollution forecasts**, personalized health guidance, and carbon emission analysis.
 
-- Scored **`96.65 / 100`** in PromptWars AI evaluation
-- **`155` passing automated tests** with **`95.41%`** critical business logic statement coverage
+- Actionable low-emission daily habit swaps powered by real-time telemetry
+- Rigorous automated testing across critical business logic
 
 <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Gemini AI</kbd> <kbd>Open-Meteo</kbd> <kbd>Recharts</kbd>
 
@@ -227,10 +218,12 @@ Gemini-powered air quality assistant delivering **48-hour pollution forecasts**,
 ### 03 — Expenso
 **AI-Powered Personal Finance Platform**
 
+<img src="https://img.shields.io/badge/PARSER%20ACCURACY-95%25%2B-16222E?style=flat-square&labelColor=0B0C10" alt="Parser Accuracy 95%+"/>
+
 Full-stack expense tracker featuring budgeting workflows, real-time analytics, and secure authentication.
 
-- Built an **AI statement parser** with **`95%+` transaction parsing accuracy**
-- Automated expense categorization, spending trends, and AI financial insights
+- AI statement parser extracting and categorizing transactions automatically
+- Interactive spending breakdowns and AI-generated financial insights
 
 <kbd>React 19</kbd> <kbd>TypeScript</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd> <kbd>AI</kbd> <kbd>Supabase</kbd>
 
@@ -244,10 +237,12 @@ Full-stack expense tracker featuring budgeting workflows, real-time analytics, a
 ### 04 — RAG Teaching Assistant
 **Retrieval-Augmented Learning System**
 
-End-to-end 5-stage RAG pipeline designed for grounded, context-aware Q&A over instructional media.
+<img src="https://img.shields.io/badge/PIPELINE-5--STAGE%20RAG-16222E?style=flat-square&labelColor=0B0C10" alt="5-Stage RAG Pipeline"/>
 
-- Converts video → audio → transcripts → vector embeddings for semantic retrieval
-- Queries serialized embeddings (`joblib`) with LLMs for accurate study answers
+End-to-end RAG pipeline engineered for grounded, context-aware question answering over instructional media.
+
+- Converts video → audio → transcripts → vector embeddings for retrieval
+- Queries serialized embeddings (`joblib`) with LLMs for focused study Q&A
 
 <kbd>Python</kbd> <kbd>RAG</kbd> <kbd>LLMs</kbd> <kbd>Vector Embeddings</kbd>
 
@@ -263,13 +258,40 @@ End-to-end 5-stage RAG pipeline designed for grounded, context-aware Q&A over in
 <summary><b>More Projects & Open Source</b></summary>
 <br/>
 
-| Project | Summary | Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **CivicFix** | AI-based civic complaint classification, CV issue detection, geospatial duplicate matching & department routing | `Python` `NLP` `ML` `CV` | [Repo ↗](https://github.com/2006-Arehan/CivicFix) |
-| **Study Group Finder** | Collaborative platform helping students discover and connect with study partners | `TypeScript` | [Live ↗](https://study-grup-finder.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/study_grup_finder) |
-| **Typing Master** | Retro terminal defense typing game with real-time WPM telemetry and accuracy tracking | `JavaScript` `HTML` `CSS` | [Live ↗](https://typing-masters.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/Typing_master) |
-| **3D Portfolio** | Personal portfolio featuring interactive 3D visuals, scroll choreography & modern UI | `React 18` `TypeScript` `Three.js` `GSAP` | [Live ↗](https://www.bhagyavarshney.in/) |
-| **FlyRank ML Notebooks** | Practical ML workflows, experiments & Colab notebooks from internship | `Jupyter` `Python` `Scikit-learn` | [Repo ↗](https://github.com/bhagya0007/flyrank-internship-ml) |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**CivicFix** — *AI Civic Management*  
+Complaint classification, CV issue detection, geospatial duplicate matching & department routing.  
+<kbd>Python</kbd> <kbd>NLP</kbd> <kbd>ML</kbd> <kbd>CV</kbd> · [Repo ↗](https://github.com/2006-Arehan/CivicFix)
+
+</td>
+<td width="50%" valign="top">
+
+**Study Group Finder** — *Collaborative Learning*  
+Platform helping students discover and connect with study partners across subjects.  
+<kbd>TypeScript</kbd> · [Live ↗](https://study-grup-finder.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/study_grup_finder)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Typing Master** — *Arcade Speed Typing Arena*  
+Retro terminal defense typing game with real-time WPM telemetry and accuracy tracking.  
+<kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> · [Live ↗](https://typing-masters.vercel.app/) · [Repo ↗](https://github.com/bhagya0007/Typing_master)
+
+</td>
+<td width="50%" valign="top">
+
+**Interactive 3D Portfolio** — *Personal Website*  
+Interactive 3D visuals, scroll choreography & modern UI/UX showcasing my work.  
+<kbd>React 18</kbd> <kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>GSAP</kbd> · [Live ↗](https://www.bhagyavarshney.in/)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -317,35 +339,50 @@ End-to-end 5-stage RAG pipeline designed for grounded, context-aware Q&A over in
 
 ## 06 / CERTIFICATIONS
 
-| Certification | Issuer | Year | Credential |
-| :--- | :--- | :---: | :---: |
-| **Google Cloud Skills Boost — 150+ Skill Badges** | Google Cloud | 2026 | [Profile ↗](https://www.skills.google/public_profiles/7b4babdb-b77d-4c7b-99ca-d5b50169c15f) |
-| **Agentic AI Certified Foundations Associate** | Oracle | 2026 | — |
-| **Cloud Infrastructure Certified Foundations Associate** | Oracle | 2026 | — |
-| **AI Skills Passport** | EY & Microsoft | 2026 | [Verify ↗](https://gsp.ey.com/shared-certificate/f7078aaf96f149109ca378b8d5ee80a6) |
-| **AI Fluency: Framework & Foundations** | Anthropic | 2026 | [Verify ↗](https://verify.skilljar.com/c/do8j8ogfx3ix) |
-| **McKinsey.org Forward Program** | McKinsey & Company | — | [Badge ↗](https://www.credly.com/badges/1746e494-5ed3-4baf-b78f-59c29a1cf7ac/linked_in_profile) |
-| **Overview of Geocomputation & Geo-web Services** | ISRO · IIRS Dehradun | 2026 | — |
-| **The Ultimate Job Ready Data Science Course** | CodeWithHarry | 2026 | — |
-| **Google AI Essentials** | Google · Coursera | — | — |
-| **Google Prompting Essentials** | Google · Coursera | — | — |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<sub>Certificate previews available on <a href="https://www.bhagyavarshney.in/#certifications">bhagyavarshney.in ↗</a> and badges on <a href="https://www.credly.com/users/bhagya-varshney">Credly ↗</a>.</sub>
+### Cloud, Agentic AI & Core
 
----
+- **150+ Google Cloud Skill Badges**  
+  <sub>Google Cloud Skills Boost · 2026 · <a href="https://www.skills.google/public_profiles/7b4babdb-b77d-4c7b-99ca-d5b50169c15f">Profile ↗</a></sub>
+- **Agentic AI Certified Foundations Associate**  
+  <sub>Oracle · 2026</sub>
+- **Cloud Infrastructure Certified Foundations Associate**  
+  <sub>Oracle · 2026</sub>
+- **AI Skills Passport**  
+  <sub>EY & Microsoft · 2026 · <a href="https://gsp.ey.com/shared-certificate/f7078aaf96f149109ca378b8d5ee80a6">Verify ↗</a></sub>
+- **AI Fluency: Framework & Foundations**  
+  <sub>Anthropic · 2026 · <a href="https://verify.skilljar.com/c/do8j8ogfx3ix">Verify ↗</a></sub>
 
-## 07 / ACTIVITY
+</td>
+<td width="50%" valign="top">
+
+### Applied AI, Data & Strategy
+
+- **McKinsey.org Forward Program**  
+  <sub>McKinsey & Company · <a href="https://www.credly.com/badges/1746e494-5ed3-4baf-b78f-59c29a1cf7ac/linked_in_profile">Badge ↗</a></sub>
+- **Overview of Geocomputation & Geo-web Services**  
+  <sub>ISRO · IIRS Dehradun · 2026</sub>
+- **The Ultimate Job Ready Data Science Course**  
+  <sub>CodeWithHarry · 2026</sub>
+- **Google AI Essentials**  
+  <sub>Google · Coursera</sub>
+- **Google Prompting Essentials**  
+  <sub>Google · Coursera</sub>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-<!-- If the shared Cloudflare worker is ever rate-limited, remove this block or point it to a self-hosted instance -->
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bhagya0007&bg_color=0B0C10&title_color=E7EDF2&color=9FB3C8&line=6F9CC4&point=EEF2F6&area=true&area_color=1E2E3E&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity Graph"/>
-
+<sub>Certificate previews on <a href="https://www.bhagyavarshney.in/#certifications">bhagyavarshney.in ↗</a> · Digital badges on <a href="https://www.credly.com/users/bhagya-varshney">Credly ↗</a></sub>
 </div>
 
 ---
 
-## 08 / CONNECT
+## 07 / CONNECT
 
 <div align="center">
 
@@ -366,6 +403,6 @@ Open to **Data Science**, **Machine Learning**, and **AI Engineering** opportuni
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:263848,50:16222E,100:0B0C10" alt="Footer wave"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:263B50,50:142333,100:0B0C10" alt="Footer wave"/>
 
 </div>
